@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+
+  <body>
+    <div id="container">
+      <h1>Welcome to Astro!</h1>
+
+      <form id="astroform">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" required />
+
+        <label for="sirname">Last Name:</label>
+        <input type="text" id="sirname"  required />
+
+        <label for="DOB">Date of Birth (Day):</label>
+        <input type="number" id="DOB"  min="1" max="31" required />
+
+        <label for="month">Month:</label>
+        <input type="number" id="month"  required min="1" max="12"/>
+
+        <label for="year">Year:</label>
+        <input type="number" id="year"  min="1990" max="2026" />
+
+        <button type="submit">Get Insights</button>
+      </form>
+
+      <div class="result" id="result"></div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
