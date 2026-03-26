@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: black;
+    color: white;
+}
+
+
+#first{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    height: 80%;
+}
+
+ .user{
+    width: 150px;
+    text-align: center;
+    padding: 5px;
+    border: 2px solid white;
+    border-radius: 4px; 
+} 
+
+img{
+    width: 100%;
+    height: 77%;
+    object-fit: cover;
+}
+
+h2{
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: rgba(243, 179, 19, 0.968);
+}

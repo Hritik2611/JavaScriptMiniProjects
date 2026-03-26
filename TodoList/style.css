@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #929887;
+    height: 100vh;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.container{
+    height: 90%;
+    width: 50%;
+    margin-top: 3%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    background-color: #777f69;
+   box-shadow:
+  5px 5px 0.3rem rgba(149, 144, 144, 0.742),
+  -1em 0 0.4em rgb(117, 115, 115);
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    gap: 38px;
+
+}
+
+.hero{
+    margin-top: 50px;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo{
+    height: 50px;
+
+}
+
+h1{
+    font-size: 50px;
+}
+
+input{
+        height: 48px;
+        width: 32rem;
+        font-size: 30px;
+        border: none;
+        border-radius: 3px  ;
+}
+
+.btn{
+    width: 4rem;
+    font-size: 20px;
+    background-color: #D61818;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    
+}
+
+.btn:hover{
+    background-color: #d5282877;
+}
+
+.show-list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15%;
+    font-size: 35px;
+}
+
+ul{
+    margin-left: 5%;
+    width: 100%;
+    list-style: none;  
+    padding: 0;      
+    margin-left: 5%;   
+}
+
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 8px;
+    
+}
